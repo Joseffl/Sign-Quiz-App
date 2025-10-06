@@ -1,0 +1,1112 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "What is the core purpose of Sign Protocol?",
+      "options": [
+        "A) Enabling verifiable on-chain attestations for identities and agreements",
+        "B) Building decentralized storage solutions",
+        "C) Creating a cryptocurrency exchange",
+        "D) Developing gaming platforms"
+      ],
+      "correct_answer": "Enabling verifiable on-chain attestations for identities and agreements",
+      "explanation": "Sign Protocol focuses on verifiable proofs for KYC, credentials, and more."
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "question": "Sign Protocol works across multiple blockchains like Ethereum and Solana.",
+      "correct_answer": true,
+      "explanation": "Its omni-chain design supports various blockchains for flexibility."
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "Which major investors support Sign Protocol?",
+      "options": [
+        "A) Coinbase Ventures and Animoca Brands",
+        "B) Sequoia, Circle, and Binance Labs",
+        "C) Google and Microsoft",
+        "D) Polygon and ConsenSys"
+      ],
+      "correct_answer": "Sequoia, Circle, and Binance Labs",
+      "explanation": "These investors back Sign’s mission to enhance trust in Web3."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "What issue does Sign Protocol address in Web3?",
+      "options": [
+        "A) High transaction fees",
+        "B) Lack of trust and verifiable data",
+        "C) Slow blockchain confirmations",
+        "D) Limited NFT marketplaces"
+      ],
+      "correct_answer": "Lack of trust and verifiable data",
+      "explanation": "It provides verifiable attestations to build trust."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "What is SignPass designed for?",
+      "options": [
+        "A) Managing decentralized digital identities",
+        "B) Facilitating token swaps",
+        "C) Storing encrypted files",
+        "D) Auditing smart contracts"
+      ],
+      "correct_answer": "Managing decentralized digital identities",
+      "explanation": "SignPass enables on-chain identity with verifiable credentials."
+    },
+    {
+      "id": 6,
+      "type": "true_false",
+      "question": "TokenTable is a tool for simplifying token airdrops and distributions.",
+      "correct_answer": true,
+      "explanation": "It makes token distribution secure and efficient for projects."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "What can developers build in the Orange Dynasty App?",
+      "options": [
+        "A) DeFi smart contracts",
+        "B) Miniapps with custom economies",
+        "C) Voting platforms",
+        "D) Cross-chain bridges"
+      ],
+      "correct_answer": "Miniapps with custom economies",
+      "explanation": "Developers create miniapps and earn from user interactions."
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "What is the role of the $SIGN token in the Orange Dynasty App?",
+      "options": [
+        "A) Paying for cloud services",
+        "B) Enabling transactions and governance",
+        "C) Staking for loans",
+        "D) Minting NFTs"
+      ],
+      "correct_answer": "Enabling transactions and governance",
+      "explanation": "It powers app interactions and community governance."
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "What is the Orange Dynasty?",
+      "options": [
+        "A) A community hub for engagement and miniapps",
+        "B) A layer-2 blockchain",
+        "C) A decentralized exchange",
+        "D) A developer SDK"
+      ],
+      "correct_answer": "A community hub for engagement and miniapps",
+      "explanation": "It’s the central platform for Sign’s community activities."
+    },
+    {
+      "id": 10,
+      "type": "true_false",
+      "question": "Users can share oranges in the Orange Dynasty via specific tweets.",
+      "correct_answer": true,
+      "explanation": "Tweeting '@sign gib [user] [number] oranges' distributes oranges."
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "How do users gain Verified status in the Orange Dynasty?",
+      "options": [
+        "A) Holding an SBT, passing ID verification, or staking 1500+ $SIGN",
+        "B) Completing a coding challenge",
+        "C) Referring new users",
+        "D) Buying a subscription"
+      ],
+      "correct_answer": "Holding an SBT, passing ID verification, or staking 1500+ $SIGN",
+      "explanation": "Verification ensures fair rewards and participation."
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "What does the Post Spotlight feature do in the Orange Dynasty App?",
+      "options": [
+        "A) Promotes posts via bidding or draws",
+        "B) Archives posts",
+        "C) Filters spam",
+        "D) Awards NFTs"
+      ],
+      "correct_answer": "Promotes posts via bidding or draws",
+      "explanation": "It boosts post visibility for 12 hours using oranges."
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Where does Sign Protocol host a Token2049 event with Rae Sremmurd?",
+      "options": [
+        "A) Dubai",
+        "B) Singapore",
+        "C) Seoul",
+        "D) New York"
+      ],
+      "correct_answer": "Singapore",
+      "explanation": "The event brings music and blockchain together in Singapore."
+    },
+    {
+      "id": 14,
+      "type": "true_false",
+      "question": "Sign Protocol partnered with Pi Network at KBW Seoul.",
+      "correct_answer": true,
+      "explanation": "The collaboration highlighted community engagement."
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "What feature is Sign Protocol adding to Hyperliquid?",
+      "options": [
+        "A) Governance system",
+        "B) $SIGN spot trading",
+        "C) Staking platform",
+        "D) Lending protocol"
+      ],
+      "correct_answer": "$SIGN spot trading",
+      "explanation": "It expands $SIGN’s trading availability."
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "What is Sign Protocol’s focus at the Upbit Developer Conference (UDC)?",
+      "options": [
+        "A) Showcasing developer tools and networking",
+        "B) Launching a token",
+        "C) Hosting a hackathon",
+        "D) Presenting a new blockchain"
+      ],
+      "correct_answer": "Showcasing developer tools and networking",
+      "explanation": "Their booth promotes developer collaboration."
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "What is the total supply of $SIGN tokens?",
+      "options": [
+        "A) 1 billion",
+        "B) 5 billion",
+        "C) 10 billion",
+        "D) 20 billion"
+      ],
+      "correct_answer": "10 billion",
+      "explanation": "The supply supports ecosystem transactions and governance."
+    },
+    {
+      "id": 18,
+      "type": "true_false",
+      "question": "$SIGN tokens are used for attestation fees and governance.",
+      "correct_answer": true,
+      "explanation": "They power contract signing and voting in the ecosystem."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "What is the goal of the S.I.G.N. initiative?",
+      "options": [
+        "A) Building a blockchain stack for governments and UBI",
+        "B) Creating a social media platform",
+        "C) Developing an NFT marketplace",
+        "D) Launching a crypto exchange"
+      ],
+      "correct_answer": "Building a blockchain stack for governments and UBI",
+      "explanation": "It focuses on CBDCs and on-chain identities."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Which blockchain supports the Sovereign Layer 2 in S.I.G.N.?",
+      "options": [
+        "A) Ethereum",
+        "B) Solana",
+        "C) BNB Chain",
+        "D) Polygon"
+      ],
+      "correct_answer": "BNB Chain",
+      "explanation": "BNB Chain enables stablecoin and liquidity solutions."
+    },
+    {
+      "id": 21,
+      "type": "true_false",
+      "question": "Sign Protocol Profile helps establish on-chain trust.",
+      "correct_answer": true,
+      "explanation": "It’s the foundation for verifiable identities."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "What tool allows developers to create custom attestation schemas?",
+      "options": [
+        "A) Schema Builder",
+        "B) Custom Schema Creation",
+        "C) Attestation Designer",
+        "D) Proof Generator"
+      ],
+      "correct_answer": "Custom Schema Creation",
+      "explanation": "It enables tailored attestation systems."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "What is a key feature of the Orange Dynasty App?",
+      "options": [
+        "A) Social engagement and miniapp ecosystems",
+        "B) Token swapping",
+        "C) Cloud storage",
+        "D) Smart contract auditing"
+      ],
+      "correct_answer": "Social engagement and miniapp ecosystems",
+      "explanation": "It fosters community and developer creativity."
+    },
+    {
+      "id": 24,
+      "type": "true_false",
+      "question": "Sign Protocol powers applications like EthSign and TokenTable.",
+      "correct_answer": true,
+      "explanation": "It’s the backbone for Sign’s ecosystem apps."
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "What does the SignX hackathon encourage?",
+      "options": [
+        "A) Building innovative projects with Sign Protocol",
+        "B) Creating centralized apps",
+        "C) Designing NFT art",
+        "D) Developing payment gateways"
+      ],
+      "correct_answer": "Building innovative projects with Sign Protocol",
+      "explanation": "It rewards creativity with attestations."
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "What is SignPass compared to in the ecosystem?",
+      "options": [
+        "A) A passport for digital identities",
+        "B) A wallet for tokens",
+        "C) A staking platform",
+        "D) A gaming app"
+      ],
+      "correct_answer": "A passport for digital identities",
+      "explanation": "It supports on-chain identity for network states."
+    },
+    {
+      "id": 27,
+      "type": "true_false",
+      "question": "Sign Protocol integrates with Plaid for financial attestations.",
+      "correct_answer": true,
+      "explanation": "It bridges traditional finance with blockchain."
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "What is Sign Chain designed for?",
+      "options": [
+        "A) Supporting DePIN and modular Layer 4",
+        "B) Gaming ecosystems",
+        "C) Payment processing",
+        "D) Social networking"
+      ],
+      "correct_answer": "Supporting DePIN and modular Layer 4",
+      "explanation": "It focuses on decentralized infrastructure."
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Which protocol uses Sign for DeFi yield attestations?",
+      "options": [
+        "A) Pencil Protocol",
+        "B) Aave",
+        "C) Uniswap",
+        "D) Compound"
+      ],
+      "correct_answer": "Pencil Protocol",
+      "explanation": "It secures auctions and rewards."
+    },
+    {
+      "id": 30,
+      "type": "true_false",
+      "question": "SignX Office Hours connect developers with experts.",
+      "correct_answer": true,
+      "explanation": "They provide guidance on the tech stack."
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question": "What does SignScan allow users to explore?",
+      "options": [
+        "A) On-chain schemas and attestations",
+        "B) Token balances",
+        "C) NFT collections",
+        "D) Social media feeds"
+      ],
+      "correct_answer": "On-chain schemas and attestations",
+      "explanation": "It visualizes Sign’s on-chain activity."
+    },
+    {
+      "id": 32,
+      "type": "true_false",
+      "question": "TokenTable supports token distribution to real-world identities.",
+      "correct_answer": true,
+      "explanation": "It uses X handles and NFTs for distribution."
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "question": "What does Ink Finance use Sign Protocol for?",
+      "options": [
+        "A) Financial management for on-chain organizations",
+        "B) Art authentication",
+        "C) Gaming rewards",
+        "D) Social scoring"
+      ],
+      "correct_answer": "Financial management for on-chain organizations",
+      "explanation": "It supports DAOs and enterprises."
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "question": "What does Plume Network integrate Sign Protocol for?",
+      "options": [
+        "A) Tokenizing real-world assets",
+        "B) Payment processing",
+        "C) Social media integration",
+        "D) Cloud storage"
+      ],
+      "correct_answer": "Tokenizing real-world assets",
+      "explanation": "It bridges off-chain and on-chain RWA data."
+    },
+    {
+      "id": 35,
+      "type": "true_false",
+      "question": "Sign Protocol is deployed on Gnosis Chain for attestations.",
+      "correct_answer": true,
+      "explanation": "It enhances security and interoperability."
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question": "What is the purpose of the SignX Showcase?",
+      "options": [
+        "A) Presenting projects and announcing prizes",
+        "B) Hosting AMAs",
+        "C) Launching tokens",
+        "D) Organizing concerts"
+      ],
+      "correct_answer": "Presenting projects and announcing prizes",
+      "explanation": "It highlights developer innovations."
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "question": "How does Aspecta use Sign Protocol?",
+      "options": [
+        "A) For on-chain builder reputations",
+        "B) For token swaps",
+        "C) For file storage",
+        "D) For voting systems"
+      ],
+      "correct_answer": "For on-chain builder reputations",
+      "explanation": "It enhances developer identity solutions."
+    },
+    {
+      "id": 38,
+      "type": "true_false",
+      "question": "Sign Protocol supports verifiable New Year’s resolutions.",
+      "correct_answer": true,
+      "explanation": "It attested thousands in a campaign."
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "question": "What is the BuilderMatrix in SignX?",
+      "options": [
+        "A) A co-building campaign with Aspecta",
+        "B) A gaming platform",
+        "C) A ranking system",
+        "D) An NFT collection"
+      ],
+      "correct_answer": "A co-building campaign with Aspecta",
+      "explanation": "It encourages collaborative development."
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "question": "What does Privasea use Sign Protocol for?",
+      "options": [
+        "A) Decentralized KYC with FHE",
+        "B) Token staking",
+        "C) Social media integration",
+        "D) Payment processing"
+      ],
+      "correct_answer": "Decentralized KYC with FHE",
+      "explanation": "It ensures secure compliance."
+    },
+    {
+      "id": 41,
+      "type": "true_false",
+      "question": "Sign Protocol powers on-chain certificate reports.",
+      "correct_answer": true,
+      "explanation": "Projects like Certified use it for verification."
+    },
+    {
+      "id": 42,
+      "type": "multiple_choice",
+      "question": "What does BeraSign use Sign Protocol for?",
+      "options": [
+        "A) Verifiable social standards on Berachain",
+        "B) Token distribution",
+        "C) Gaming rewards",
+        "D) Payment systems"
+      ],
+      "correct_answer": "Verifiable social standards on Berachain",
+      "explanation": "It builds trust on Berachain."
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "question": "What is a key feature of Proofs.money?",
+      "options": [
+        "A) Bridging open banking with Plaid",
+        "B) Creating NFTs",
+        "C) Hosting events",
+        "D) Staking tokens"
+      ],
+      "correct_answer": "Bridging open banking with Plaid",
+      "explanation": "It connects TradFi and DeFi."
+    },
+    {
+      "id": 44,
+      "type": "true_false",
+      "question": "Sign Protocol supports developer reputations via attestations.",
+      "correct_answer": true,
+      "explanation": "It’s used with partners like Aspecta."
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "question": "What does SignKaleidoscope visualize?",
+      "options": [
+        "A) On-chain attestations and schemas",
+        "B) Token transactions",
+        "C) NFT galleries",
+        "D) Social feeds"
+      ],
+      "correct_answer": "On-chain attestations and schemas",
+      "explanation": "It’s an explorer for Sign’s ecosystem."
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "question": "What does RNS integrate with Sign Protocol for?",
+      "options": [
+        "A) Palau ID attestations in dApps",
+        "B) Email verification",
+        "C) Phone authentication",
+        "D) Biometric data"
+      ],
+      "correct_answer": "Palau ID attestations in dApps",
+      "explanation": "It supports identity in decentralized apps."
+    },
+    {
+      "id": 47,
+      "type": "true_false",
+      "question": "Zeronym uses Sign Protocol for Proof-of-Humanity.",
+      "correct_answer": true,
+      "explanation": "It helps prevent Sybil attacks."
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "question": "What is a key focus of SignX Radio discussions?",
+      "options": [
+        "A) Identity and attestation solutions",
+        "B) Tokenomics only",
+        "C) Marketing strategies",
+        "D) Legal frameworks"
+      ],
+      "correct_answer": "Identity and attestation solutions",
+      "explanation": "It explores use cases like MPC-TLS and AI."
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "question": "What does BaseName use Sign Protocol for?",
+      "options": [
+        "A) Attesting ownership of Base Names",
+        "B) Tracking wallet balances",
+        "C) Recording transactions",
+        "D) Minting NFTs"
+      ],
+      "correct_answer": "Attesting ownership of Base Names",
+      "explanation": "It verifies identity with social IDs."
+    },
+    {
+      "id": 50,
+      "type": "true_false",
+      "question": "Sign Protocol supports attestation for artwork authenticity.",
+      "correct_answer": true,
+      "explanation": "It verifies creative works."
+    },
+    {
+      "id": 51,
+      "type": "multiple_choice",
+      "question": "What is a benefit of staking $SIGN tokens?",
+      "options": [
+        "A) Access to special roles and rewards",
+        "B) Free cloud storage",
+        "C) Voting in external DAOs",
+        "D) Exclusive NFTs only"
+      ],
+      "correct_answer": "Access to special roles and rewards",
+      "explanation": "Staking offers community perks."
+    },
+    {
+      "id": 52,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol enable for ZetaChain?",
+      "options": [
+        "A) Airdrops linked to web2 identities",
+        "B) Token swaps",
+        "C) Staking rewards",
+        "D) NFT minting"
+      ],
+      "correct_answer": "Airdrops linked to web2 identities",
+      "explanation": "It connects identities to wallet addresses."
+    },
+    {
+      "id": 53,
+      "type": "true_false",
+      "question": "Sign Protocol collaborates with OpenLayer for computation.",
+      "correct_answer": true,
+      "explanation": "It supports optimistic verifiable computation."
+    },
+    {
+      "id": 54,
+      "type": "multiple_choice",
+      "question": "What is a core feature of Sign’s ecosystem?",
+      "options": [
+        "A) Omni-chain attestation support",
+        "B) Centralized governance",
+        "C) Single-chain focus",
+        "D) NFT trading only"
+      ],
+      "correct_answer": "Omni-chain attestation support",
+      "explanation": "It ensures cross-chain compatibility."
+    },
+    {
+      "id": 55,
+      "type": "multiple_choice",
+      "question": "What does the SignX program encourage?",
+      "options": [
+        "A) Building projects with attestations",
+        "B) Creating centralized apps",
+        "C) Designing NFT art",
+        "D) Developing exchanges"
+      ],
+      "correct_answer": "Building projects with attestations",
+      "explanation": "It fosters innovation with Sign’s tools."
+    },
+    {
+      "id": 56,
+      "type": "true_false",
+      "question": "Sign Protocol supports tokenized real-world assets.",
+      "correct_answer": true,
+      "explanation": "It bridges on-chain and off-chain data."
+    },
+    {
+      "id": 57,
+      "type": "multiple_choice",
+      "question": "What is a goal of the Orange Dynasty community?",
+      "options": [
+        "A) Fostering engagement through apps and rewards",
+        "B) Building a new blockchain",
+        "C) Creating a payment gateway",
+        "D) Hosting NFT auctions"
+      ],
+      "correct_answer": "Fostering engagement through apps and rewards",
+      "explanation": "It’s about community and creativity."
+    },
+    {
+      "id": 58,
+      "type": "multiple_choice",
+      "question": "What does Tabichain use TokenTable for?",
+      "options": [
+        "A) Dutch auction token sales",
+        "B) Fixed-price sales",
+        "C) Lottery distributions",
+        "D) Bonding curves"
+      ],
+      "correct_answer": "Dutch auction token sales",
+      "explanation": "It secures token sales with contracts."
+    },
+    {
+      "id": 59,
+      "type": "true_false",
+      "question": "Sign Protocol supports on-chain governance voting.",
+      "correct_answer": true,
+      "explanation": "$SIGN tokens enable community decisions."
+    },
+    {
+      "id": 60,
+      "type": "multiple_choice",
+      "question": "What is a key use case for SignPass?",
+      "options": [
+        "A) Digital identity for network states",
+        "B) Token vesting",
+        "C) Gaming rewards",
+        "D) Payment processing"
+      ],
+      "correct_answer": "Digital identity for network states",
+      "explanation": "It supports on-chain identities."
+    },
+    {
+      "id": 61,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol offer for DeFi projects?",
+      "options": [
+        "A) Verifiable attestations for yields",
+        "B) Token swapping tools",
+        "C) Lending protocols",
+        "D) NFT marketplaces"
+      ],
+      "correct_answer": "Verifiable attestations for yields",
+      "explanation": "It secures DeFi operations."
+    },
+    {
+      "id": 62,
+      "type": "true_false",
+      "question": "Sign Protocol integrates with Base for attestations.",
+      "correct_answer": true,
+      "explanation": "It supports ecosystem growth."
+    },
+    {
+      "id": 63,
+      "type": "multiple_choice",
+      "question": "What is a benefit of the SignX hackathon?",
+      "options": [
+        "A) Rewards for innovative attestation projects",
+        "B) Free NFTs for all",
+        "C) Travel sponsorships",
+        "D) Cash prizes only"
+      ],
+      "correct_answer": "Rewards for innovative attestation projects",
+      "explanation": "It encourages creative use of Sign’s tools."
+    },
+    {
+      "id": 64,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol enable for Proofs.money?",
+      "options": [
+        "A) Verified financial profiles",
+        "B) Token minting",
+        "C) Social media integration",
+        "D) Cloud backups"
+      ],
+      "correct_answer": "Verified financial profiles",
+      "explanation": "It connects banking with blockchain."
+    },
+    {
+      "id": 65,
+      "type": "true_false",
+      "question": "Sign Protocol supports decentralized KYC solutions.",
+      "correct_answer": true,
+      "explanation": "It works with partners like Privasea."
+    },
+    {
+      "id": 66,
+      "type": "multiple_choice",
+      "question": "What is a focus of SignX Radio?",
+      "options": [
+        "A) Exploring attestation use cases",
+        "B) Token launches",
+        "C) Marketing tips",
+        "D) Legal advice"
+      ],
+      "correct_answer": "Exploring attestation use cases",
+      "explanation": "It explores identity and AI solutions."
+    },
+    {
+      "id": 67,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol offer for developers?",
+      "options": [
+        "A) Custom attestation tools",
+        "B) NFT minting platforms",
+        "C) Payment gateways",
+        "D) Cloud storage"
+      ],
+      "correct_answer": "Custom attestation tools",
+      "explanation": "It enables tailored attestation systems."
+    },
+    {
+      "id": 68,
+      "type": "true_false",
+      "question": "Sign Protocol supports Sybil resistance.",
+      "correct_answer": true,
+      "explanation": "It supports Proof-of-Humanity solutions."
+    },
+    {
+      "id": 69,
+      "type": "multiple_choice",
+      "question": "What is a feature of the Orange Dynasty App?",
+      "options": [
+        "A) Community-driven miniapp ecosystems",
+        "B) Token swapping",
+        "C) File encryption",
+        "D) Smart contract auditing"
+      ],
+      "correct_answer": "Community-driven miniapp ecosystems",
+      "explanation": "It fosters user and developer engagement."
+    },
+    {
+      "id": 70,
+      "type": "multiple_choice",
+      "question": "What does Ink Finance use Sign Protocol for?",
+      "options": [
+        "A) Financial management for DAOs",
+        "B) Gaming platforms",
+        "C) Social networks",
+        "D) Payment systems"
+      ],
+      "correct_answer": "Financial management for DAOs",
+      "explanation": "It supports on-chain organizations."
+    },
+    {
+      "id": 71,
+      "type": "true_false",
+      "question": "Sign Protocol enables on-chain voting systems.",
+      "correct_answer": true,
+      "explanation": "It supports governance with $SIGN."
+    },
+    {
+      "id": 72,
+      "type": "multiple_choice",
+      "question": "What is a goal of S.I.G.N.’s Sovereign Layer 2?",
+      "options": [
+        "A) Supporting national stablecoins",
+        "B) Building NFT marketplaces",
+        "C) Creating social platforms",
+        "D) Hosting events"
+      ],
+      "correct_answer": "Supporting national stablecoins",
+      "explanation": "It enhances global liquidity."
+    },
+    {
+      "id": 73,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol offer for RWA?",
+      "options": [
+        "A) Tokenization of real-world assets",
+        "B) Token swaps",
+        "C) Gaming rewards",
+        "D) Social scoring"
+      ],
+      "correct_answer": "Tokenization of real-world assets",
+      "explanation": "It bridges off-chain and on-chain data."
+    },
+    {
+      "id": 74,
+      "type": "true_false",
+      "question": "Sign Protocol supports attestations for DeFi auctions.",
+      "correct_answer": true,
+      "explanation": "It secures yields and rewards."
+    },
+    {
+      "id": 75,
+      "type": "multiple_choice",
+      "question": "What is a key feature of TokenTable?",
+      "options": [
+        "A) Secure token distribution",
+        "B) NFT minting",
+        "C) Cloud storage",
+        "D) Social media integration"
+      ],
+      "correct_answer": "Secure token distribution",
+      "explanation": "It streamlines airdrops and vesting."
+    },
+    {
+      "id": 76,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol enable for BaseName?",
+      "options": [
+        "A) Verifying Base Name ownership",
+        "B) Tracking transactions",
+        "C) Minting tokens",
+        "D) Storing files"
+      ],
+      "correct_answer": "Verifying Base Name ownership",
+      "explanation": "It supports identity attestations."
+    },
+    {
+      "id": 77,
+      "type": "true_false",
+      "question": "Sign Protocol is used for on-chain artwork authentication.",
+      "correct_answer": true,
+      "explanation": "It verifies creative works."
+    },
+    {
+      "id": 78,
+      "type": "multiple_choice",
+      "question": "What does SignX encourage developers to build?",
+      "options": [
+        "A) Attestation-based applications",
+        "B) Centralized apps",
+        "C) Designing NFT art",
+        "D) Developing exchanges"
+      ],
+      "correct_answer": "Attestation-based applications",
+      "explanation": "It fosters innovation with Sign’s tools."
+    },
+    {
+      "id": 79,
+      "type": "multiple_choice",
+      "question": "What is a focus of the Orange Dynasty App?",
+      "options": [
+        "A) Social and economic engagement",
+        "B) Token swapping",
+        "C) File storage",
+        "D) Smart contract auditing"
+      ],
+      "correct_answer": "Social and economic engagement",
+      "explanation": "It builds community connections."
+    },
+    {
+      "id": 80,
+      "type": "true_false",
+      "question": "Sign Protocol supports cross-chain attestations.",
+      "correct_answer": true,
+      "explanation": "It works across multiple blockchains."
+    },
+    {
+      "id": 81,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol offer developers?",
+      "options": [
+        "A) Custom attestation tools",
+        "B) NFT minting platforms",
+        "C) Payment gateways",
+        "D) Cloud storage"
+      ],
+      "correct_answer": "Custom attestation tools",
+      "explanation": "It enables tailored attestation systems."
+    },
+    {
+      "id": 82,
+      "type": "multiple_choice",
+      "question": "What is a key use case for SignPass?",
+      "options": [
+        "A) Digital identity for network states",
+        "B) Token vesting",
+        "C) Gaming rewards",
+        "D) Payment processing"
+      ],
+      "correct_answer": "Digital identity for network states",
+      "explanation": "It supports on-chain identities."
+    },
+    {
+      "id": 83,
+      "type": "true_false",
+      "question": "Sign Protocol supports decentralized KYC.",
+      "correct_answer": true,
+      "explanation": "It works with partners like Privasea."
+    },
+    {
+      "id": 84,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol enable for Plume Network?",
+      "options": [
+        "A) Tokenizing real-world assets",
+        "B) Token swaps",
+        "C) Social media integration",
+        "D) Cloud backups"
+      ],
+      "correct_answer": "Tokenizing real-world assets",
+      "explanation": "It bridges off-chain and on-chain data."
+    },
+    {
+      "id": 85,
+      "type": "multiple_choice",
+      "question": "What does SignScan provide?",
+      "options": [
+        "A) Visualization of attestations",
+        "B) Token balances",
+        "C) NFT galleries",
+        "D) Social feeds"
+      ],
+      "correct_answer": "Visualization of attestations",
+      "explanation": "It explores on-chain schemas."
+    },
+    {
+      "id": 86,
+      "type": "true_false",
+      "question": "Sign Protocol supports Proof-of-Humanity solutions.",
+      "correct_answer": true,
+      "explanation": "It supports Proof-of-Humanity solutions."
+    },
+    {
+      "id": 87,
+      "type": "multiple_choice",
+      "question": "What is a feature of TokenTable?",
+      "options": [
+        "A) Distribution to real-world identities",
+        "B) Token swapping",
+        "C) File encryption",
+        "D) Social media integration"
+      ],
+      "correct_answer": "Distribution to real-world identities",
+      "explanation": "It uses X handles and NFTs."
+    },
+    {
+      "id": 88,
+      "type": "multiple_choice",
+      "question": "What does Ink Finance use Sign Protocol for?",
+      "options": [
+        "A) Financial management for DAOs",
+        "B) Gaming platforms",
+        "C) Social networks",
+        "D) Payment systems"
+      ],
+      "correct_answer": "Financial management for DAOs",
+      "explanation": "It supports on-chain organizations."
+    },
+    {
+      "id": 89,
+      "type": "true_false",
+      "question": "Sign Protocol enables on-chain voting systems.",
+      "correct_answer": true,
+      "explanation": "It supports governance with $SIGN."
+    },
+    {
+      "id": 90,
+      "type": "multiple_choice",
+      "question": "What is a goal of S.I.G.N.’s Sovereign Layer 2?",
+      "options": [
+        "A) Supporting national stablecoins",
+        "B) Building NFT marketplaces",
+        "C) Creating social platforms",
+        "D) Hosting events"
+      ],
+      "correct_answer": "Supporting national stablecoins",
+      "explanation": "It enhances global liquidity."
+    },
+    {
+      "id": 91,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol offer for RWA?",
+      "options": [
+        "A) Tokenization of real-world assets",
+        "B) Token swaps",
+        "C) Gaming rewards",
+        "D) Social scoring"
+      ],
+      "correct_answer": "Tokenization of real-world assets",
+      "explanation": "It bridges off-chain and on-chain data."
+    },
+    {
+      "id": 92,
+      "type": "true_false",
+      "question": "Sign Protocol is live on Base for attestations.",
+      "correct_answer": true,
+      "explanation": "It supports ecosystem growth."
+    },
+    {
+      "id": 93,
+      "type": "multiple_choice",
+      "question": "What does SignX encourage?",
+      "options": [
+        "A) Building attestation-based apps",
+        "B) Creating centralized apps",
+        "C) Designing NFT art",
+        "D) Developing exchanges"
+      ],
+      "correct_answer": "Building attestation-based apps",
+      "explanation": "It fosters innovation with Sign’s tools."
+    },
+    {
+      "id": 94,
+      "type": "multiple_choice",
+      "question": "What does Proofs.money enable?",
+      "options": [
+        "A) Verified financial profiles",
+        "B) Token minting",
+        "C) Social media integration",
+        "D) Cloud backups"
+      ],
+      "correct_answer": "Verified financial profiles",
+      "explanation": "It connects banking with blockchain."
+    },
+    {
+      "id": 95,
+      "type": "true_false",
+      "question": "Sign Protocol supports decentralized KYC.",
+      "correct_answer": true,
+      "explanation": "It works with partners like Privasea."
+    },
+    {
+      "id": 96,
+      "type": "multiple_choice",
+      "question": "What is a focus of SignX Radio?",
+      "options": [
+        "A) Exploring attestation use cases",
+        "B) Token launches",
+        "C) Marketing tips",
+        "D) Legal advice"
+      ],
+      "correct_answer": "Exploring attestation use cases",
+      "explanation": "It explores identity and AI solutions."
+    },
+    {
+      "id": 97,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol offer developers?",
+      "options": [
+        "A) Custom attestation tools",
+        "B) NFT minting platforms",
+        "C) Payment gateways",
+        "D) Cloud storage"
+      ],
+      "correct_answer": "Custom attestation tools",
+      "explanation": "It enables tailored attestation systems."
+    },
+    {
+      "id": 98,
+      "type": "true_false",
+      "question": "Sign Protocol supports Sybil resistance.",
+      "correct_answer": true,
+      "explanation": "It supports Proof-of-Humanity solutions."
+    },
+    {
+      "id": 99,
+      "type": "multiple_choice",
+      "question": "What is a feature of the Orange Dynasty App?",
+      "options": [
+        "A) Community-driven miniapp ecosystems",
+        "B) Token swapping",
+        "C) File encryption",
+        "D) Smart contract auditing"
+      ],
+      "correct_answer": "Community-driven miniapp ecosystems",
+      "explanation": "It fosters user and developer engagement."
+    },
+    {
+      "id": 100,
+      "type": "multiple_choice",
+      "question": "What does Sign Protocol enable for Ink Finance?",
+      "options": [
+        "A) Financial management for DAOs",
+        "B) Gaming platforms",
+        "C) Social networks",
+        "D) Payment systems"
+      ],
+      "correct_answer": "Financial management for DAOs",
+      "explanation": "It supports on-chain organizations."
+    }
+  ]
+}
