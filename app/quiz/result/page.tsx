@@ -4,6 +4,13 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
 
+interface QuizAnswer {
+  question: string
+  selectedOption: string
+  correctOption: string
+  isCorrect: boolean
+}
+
 export default function ResultPage() {
   const router = useRouter()
   const [score, setScore] = useState<number>(0)
@@ -11,16 +18,20 @@ export default function ResultPage() {
   const [name, setName] = useState<string>('')
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const storedAnswers = localStorage.getItem('quizAnswers')
-      const storedName = localStorage.getItem('playerName') || ''
-      setName(storedName)
+    if (typeof window === 'undefined') return
 
-      if (storedAnswers) {
-        const answers = JSON.parse(storedAnswers)
-        const correctCount = answers.filter((a: any) => a.isCorrect).length
+    const storedAnswers = localStorage.getItem('quizAnswers')
+    const storedName = localStorage.getItem('playerName') || ''
+    setName(storedName)
+
+    if (storedAnswers) {
+      try {
+        const answers: QuizAnswer[] = JSON.parse(storedAnswers)
+        const correctCount = answers.filter(a => a.isCorrect).length
         setScore(correctCount)
         setTotal(answers.length)
+      } catch (error) {
+        console.error('Error parsing stored answers:', error)
       }
     }
   }, [])
